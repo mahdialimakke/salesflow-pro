@@ -1,0 +1,49 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+
+# =====================
+# Builds
+# =====================
+dist/
+dist-ssr/
+dist-electron/
+win-unpacked/
+
+# =====================
+# Environment
+# =====================
+.env
+.env.local
+*.local
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =====================
+# Electron
+# =====================
+*.exe
+*.blockmap
+
+# =====================
+# Editors & OS
+# =====================
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
